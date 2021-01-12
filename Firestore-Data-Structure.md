@@ -5,9 +5,9 @@ Firestore Root
 	├── general
 	│	├── players
 	│	│	└── {uid}
-	│	│		├── answer
-	│	│		├── nickname
-	│	│		└── sips
+	│	│	      ├── answer
+	│	│	      ├── nickname
+	│	│	      └── sips
 	│	├── created
 	│	├── currentTask
 	│	├── evalStata
