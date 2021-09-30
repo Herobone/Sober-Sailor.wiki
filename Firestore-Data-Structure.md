@@ -1,31 +1,31 @@
 # Firestore Data Structure
 ```bash=
 Firestore Root
-├── {gameID}
-	├── general
+├── games
+	├── {gameID}
 	│	├── players
 	│	│	└── {uid}
 	│	│	      ├── answer
 	│	│	      ├── nickname
 	│	│	      └── sips
-	│	├── created
+	│	├── minigames
+	│	│	└── tictactoe
+	│	│		├── squares
+	│	│		├── stepNumber
+	│	│		├── isXNext
+	│	│		├── playerX
+	│	│		└── playerO
 	│	├── currentTask
-	│	├── evalStata
-	│	├── host
-	│	├── penalty
-	│	├── pollState
-	│	├── round
+	│	├── type
 	│	├── taskTarget
-	│	└── type
-	├── register
-	│	└── playerUidMap
-	├── tictactoe
-	│	├── squares
-	│	├── stepNumber
-	│	├── isXNext
-	│	├── playerX
-	│	└── playerO
-	└── diow
-		├── word
-		└── answers
+	│	├── penalty
+	│	├── round
+	│	├── host
+	│	├── pollState
+	│	├── evalState
+	│	├── created
+	│	├── register
+	│	├── evaluationScoreboard
+	│	└── scoreboard
+
 ```
